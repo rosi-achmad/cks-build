@@ -10,10 +10,10 @@ sudo curl https://raw.githubusercontent.com/rosi-achmad/cks-build/refs/heads/mai
 ```
 
 # Eg: To generate the latest kubernetes iso
-1.32.1,		kubernetes version, see https://github.com/kubernetes/kubernetes/releases  
-1.6.2,		CNI version, see https://github.com/containernetworking/plugins/releases  
-1.32.0,		cri-tools version, see https://github.com/kubernetes-sigs/cri-tools/releases  
-3.29.1,		calico addon for kubernetes, see https://github.com/projectcalico/calico/releases  
+1.33.4,		kubernetes version, see https://github.com/kubernetes/kubernetes/releases  
+1.7.1,		CNI version, see https://github.com/containernetworking/plugins/releases  
+1.33.0,		cri-tools version, see https://github.com/kubernetes-sigs/cri-tools/releases  
+3.30.3,		calico addon for kubernetes, see https://github.com/projectcalico/calico/releases  
 2.7.0,		kubernetes dashboard version, see https://github.com/kubernetes/dashboard/release
 
 # Usage:  
@@ -24,10 +24,10 @@ sudo curl https://raw.githubusercontent.com/rosi-achmad/cks-build/refs/heads/mai
 # Example:  
 CNI using Calico:
 ```shell
-./create-kubernetes-binaries-iso.sh ./ 1.32.1 1.6.2 1.32.0 https://raw.githubusercontent.com/projectcalico/calico/v3.29.1/manifests/calico.yaml https://raw.githubusercontent.com/kubernetes/dashboard/v2.7.0/aio/deploy/recommended.yaml setup-v1.32.1-calico  
+./create-kubernetes-binaries-iso.sh ./ 1.33.4 1.7.1 1.33.0 https://raw.githubusercontent.com/projectcalico/calico/v3.30.3/manifests/calico.yaml https://raw.githubusercontent.com/kubernetes/dashboard/v2.7.0/aio/deploy/recommended.yaml setup-v1.32.1-calico  
 ```
 
 CNI using Cilium:
 ```shell
-./create-kubernetes-binaries-iso.sh ./ 1.32.1 1.6.2 1.32.0 https://raw.githubusercontent.com/rosi-achmad/cks-build/refs/heads/main/cilium-install.yaml https://raw.githubusercontent.com/kubernetes/dashboard/v2.7.0/aio/deploy/recommended.yaml setup-v1.32.1-cilium
+./create-kubernetes-binaries-iso.sh ./ 1.33.4 1.7.1 1.33.0 https://raw.githubusercontent.com/rosi-achmad/cks-build/refs/heads/main/cilium-install.yaml https://raw.githubusercontent.com/kubernetes/dashboard/v2.7.0/aio/deploy/recommended.yaml setup-v1.32.1-cilium
 ```
