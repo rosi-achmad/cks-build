@@ -29,5 +29,5 @@ CNI using Calico:
 
 CNI using Cilium:
 ```shell
-./create-kubernetes-binaries-iso.sh ./ 1.33.4 1.7.1 1.33.0 https://raw.githubusercontent.com/rosi-achmad/cks-build/refs/heads/k8s-v1.33.4/cilium-install.yaml https://raw.githubusercontent.com/kubernetes/dashboard/v2.7.0/aio/deploy/recommended.yaml setup-v1.32.1-cilium
+./create-kubernetes-binaries-iso.sh ./ 1.33.4 1.7.1 1.33.0 https://raw.githubusercontent.com/rosi-achmad/cks-build/refs/heads/main/cilium-install.yaml https://raw.githubusercontent.com/kubernetes/dashboard/v2.7.0/aio/deploy/recommended.yaml setup-v1.32.1-cilium
 ```
